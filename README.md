@@ -21,6 +21,7 @@ This project is licensed under the **MIT License**, consistent with the license 
 A copy of the MIT License is included in this repository. You are free to use, modify, and distribute this software in accordance with the license terms.
 
 Copyright (c) 2025 ivysone
+
 Copyright (c) 2026 NK
 
 ## Acknowledgements
