@@ -9,7 +9,7 @@ This project is based on and adapted from an existing open-source project licens
 This project uses code and/or files from the following repository:
 
 * **Original Author:** ivysone
-* **Original Repository:** [<GitHub Repository URL>](https://github.com/ivysone/Will-you-be-my-Valentine-?tab=MIT-1-ov-file)
+* **Original Repository:** https://github.com/ivysone/Will-you-be-my-Valentine-?tab=MIT-1-ov-file
 * **License:** MIT License
 
 All credit for the original implementation and idea goes to the original author. Any modifications, extensions, or integrations made in this repository are my own responsibility.
